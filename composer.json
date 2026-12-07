@@ -31,7 +31,7 @@
         "friendsofphp/php-cs-fixer": "^3.95.33",
         "infection/infection": "^0.35.12",
         "php-parallel-lint/php-parallel-lint": "^1.4",
-        "phpstan/extension-installer": "^1.4.3",
+        "phpstan/extension-installer": "^1.4.4",
         "phpstan/phpstan": "^2.3.2",
         "phpstan/phpstan-deprecation-rules": "^2.0.6",
         "phpstan/phpstan-phpunit": "^2.1.7",
